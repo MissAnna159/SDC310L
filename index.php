@@ -6,9 +6,9 @@
 
 <body>
     <?php echo '<h1 style="text-align: center;">Welcome to PHP!</h1>'?>
-    <?php echo '<h2 style="text-align: center;">My Name is Your Name Here</h2>' ?>
-    <?php echo '<p style="text-align: center;">The Date is Insert the current date here</p>' ?>
-    <?php echo '<p style="text-align: center;">The Time is Insert the current time here</p>' ?>
+    <?php echo '<h2 style="text-align: center;">My Name is Caroline Anascavage</h2>' ?>
+    <?php echo '<p style="text-align: center;">The Date is 12/20/2026</p>' ?>
+    <?php echo '<p style="text-align: center;">The Time is 10:00pm</p>' ?>
 </body>
 
 </html>
